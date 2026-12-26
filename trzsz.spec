@@ -1,5 +1,5 @@
 Name:           trzsz
-Version:        1.2.1
+Version:        1.2.2
 Release:        1
 Summary:        Simple file transfer tools, similar to lrzsz (rz/sz), and compatible with tmux.
 
@@ -37,6 +37,9 @@ install -m 0755 %{_builddir}/bin/trzsz %{buildroot}%{_bindir}/trzsz
 %{_bindir}/trzsz
 
 %changelog
+* Sat Dec 26 2026 Lonny Wong <lonnywong@qq.com> - 1.2.2-1
+- Update to trzsz v1.2.2
+
 * Sun Dec 06 2026 Lonny Wong <lonnywong@qq.com> - 1.2.1-1
 - Update to trzsz v1.2.1
 
